@@ -1829,4 +1829,9 @@ html.sda .evc.r .evc-name{animation-name:evcNameR}
 .ph.evh .ph-img::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,8,10,.62),rgba(8,8,10,.15) 70%),linear-gradient(0deg,rgba(8,8,10,.55),transparent 45%);pointer-events:none}
 @media (max-width:760px){.ph.evh .ph-img img{object-position:62% 50%;-webkit-mask-image:none;mask-image:none}.ph.evh .ph-img::after{background:linear-gradient(180deg,rgba(8,8,10,.35),rgba(8,8,10,.75))}}
 
+/* Runde 60: Karte erst nach Klick */
+.gmap .gmap-ph{min-height:inherit;height:100%}
+.gmap.on .gmap-ph{display:none}
+.gmap-ph small a{color:inherit;text-decoration:underline}
+
 gm-b{font-weight:bolder}
